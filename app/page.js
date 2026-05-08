@@ -1,66 +1,187 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
 export default function Home() {
+  const chipCards = [
+    { title: "AI5", subtitle: "Powering FSD & Tesla Optimus" },
+    { title: "AI6", subtitle: "Powering Tesla Optimus" },
+    { title: "D3", subtitle: "Powering Space" },
+    { title: "Beyond", subtitle: "...and Beyond" },
+  ];
+
+  const builderColumns = [
+    {
+      brand: "TESLA",
+      points: [
+        "Delivered 8M+ vehicles to date",
+        "Launched AI-based camera-only unsupervised self-driving",
+        "Designed Tesla Optimus to support large-scale production",
+      ],
+    },
+    {
+      brand: "xAI",
+      points: [
+        "Built first GW-scale AI training cluster",
+        "Created largest coherent supercomputer",
+        "Only company capable of building orbital AI compute at scale",
+      ],
+    },
+    {
+      brand: "SPACEX",
+      points: [
+        "Developed first reusable rockets",
+        "Launches 90% of global mass to orbit",
+        "Built world&apos;s most powerful rocket ever",
+      ],
+    },
+  ];
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="terafab">
+      <section className="section hero">
+        <video
+          className="heroVideo"
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          src="https://terafab.ai/media/TERAFAB_ELECTRIC_V13_WEB.mp4"
         />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
+        <div className="overlay" />
+        <div className="content center">
+          <h1 className="heroTitle">TERAFAB</h1>
+          <p className="subtitle heroSubtitle">JOIN US ON OUR JOURNEY</p>
+          <div className="brands heroBrands">
+            <span>TESLA</span>
+            <span className="divider">|</span>
+            <span>xAI</span>
+            <span className="divider">|</span>
+            <span>SPACEX</span>
+          </div>
+          <div className="buttonRow">
+            <button>WATCH NOW</button>
+            <button className="secondary">SHARE YOUR RESUME</button>
+          </div>
+        </div>
+      </section>
+
+      <section className="postHero">
+
+        <div className="postHeroMiddle">
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            Tesla, SpaceX, and xAI are launching the most epic chip-building effort
+            ever - combining logic, memory and advanced packaging under one roof.
+          </p>
+          <p>
+            Terafab will close the gap between today&apos;s chip production and the
+            future&apos;s demand - a future among the stars.
           </p>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="section bg-civilization">
+        <div className="overlay dark" />
+        <div className="content leftNarrow">
+          <h2>We aspire to be a galactic civilization</h2>
+          <div className="kardashev">
+            <span>Type I</span>
+            <span>Type II</span>
+            <span>Type III</span>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="section bg-capacity">
+        <div className="overlay dark" />
+        <div className="content split">
+          <div className="leftPanel">
+            <h2>Scaling for massive capacity</h2>
+            <div className="statCard">
+              <h3>1 BILLION</h3>
+              <p>Tesla Optimus robots to do the work</p>
+            </div>
+            <div className="statCard">
+              <h3>10 MILLION</h3>
+              <p>Tons of mass/year launched into orbit</p>
+            </div>
+            <div className="statCard">
+              <h3>1 TW+</h3>
+              <p>Solar power needed</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-lunar">
+        <div className="overlay" />
+        <div className="content">
+          <h2>The next step: lunar mass drivers</h2>
+          <button>WATCH NOW</button>
+        </div>
+      </section>
+
+      <section className="section black">
+        <div className="content wide">
+          <div className="metrics">
+            <span>Terafab</span>
+            <span>0.5 TW current annual U.S. consumption</span>
+            <span>1 TW/year Terafab output</span>
+          </div>
+          <h2>Producing chips for use on Earth and in space</h2>
+          <div className="chipGrid">
+            {chipCards.map((card) => (
+              <article key={card.title} className="chipCard">
+                <h3>{card.title}</h3>
+                <p>{card.subtitle}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-builders">
+        <div className="overlay dark" />
+        <div className="content wide">
+          <h2>We&apos;re builders. We&apos;ve done the impossible before.</h2>
+          <div className="buildersGrid">
+            {builderColumns.map((col) => (
+              <article key={col.brand} className="builderCard">
+                <h3>{col.brand}</h3>
+                {col.points.map((point) => (
+                  <p key={point}>{point}</p>
+                ))}
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-sun">
+        <div className="overlay heavy" />
+        <div className="content leftNarrow">
+          <h2>Harnessing the power of the Sun</h2>
+          <ul>
+            <li>Maximize utilization of the Sun&apos;s energy</li>
+            <li>Produce AI chips at scale</li>
+            <li>Unlock interplanetary travel</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="section bg-space">
+        <div className="overlay dark" />
+        <div className="content leftNarrow">
+          <h2>Space: The only truly scalable solution for the future of AI</h2>
+          <div className="costGrid">
+            <div>
+              <h3>Cost of compute on Earth</h3>
+              <p>Power build, land, permitting, cooling, and infrastructure.</p>
+            </div>
+            <div>
+              <h3>Cost of compute in space</h3>
+              <p>Launch cost, satellite build, and operating systems.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }

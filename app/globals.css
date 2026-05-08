@@ -1,14 +1,4 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600&family=Orbitron:wght@500;700&display=swap");
 
 html {
   height: 100%;
@@ -22,11 +12,9 @@ body {
 
 body {
   min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: #030305;
+  font-family: "Exo 2", "Segoe UI", Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -42,8 +30,381 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+.terafab {
+  background: #000;
+}
+
+.postHero {
+  background: #000;
+}
+
+.postHeroTop {
+  position: relative;
+  min-height: 34vh;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.postHeroTop .content {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.postHeroMiddle {
+  min-height: 36vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.8rem;
+  padding: 3rem 1rem;
+  text-align: center;
+  background: #020203;
+}
+
+.postHeroMiddle p {
+  width: min(540px, 92%);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(1rem, 1.45vw, 1.95rem);
+  line-height: 1.35;
+}
+
+.section {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background-size: cover;
+  background-position: center;
+  isolation: isolate;
+}
+
+.hero {
+  overflow: hidden;
+}
+
+.heroVideo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -1;
+  filter: brightness(1.3) contrast(1.1) saturate(1.12);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.18));
+}
+
+.hero .overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.08));
+}
+
+.overlay.dark {
+  background: rgba(0, 0, 0, 0.63);
+}
+
+.overlay.heavy {
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.87),
+    rgba(0, 0, 0, 0.66),
+    rgba(0, 0, 0, 0.24)
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.content.center {
+  text-align: center;
+}
+
+.content.wide {
+  width: min(1240px, 94%);
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 8vw, 5.4rem);
+  line-height: 1;
+}
+
+.heroTitle {
+  font-family: "Orbitron", "Exo 2", sans-serif;
+  font-size: clamp(3.1rem, 8vw, 6rem);
+  letter-spacing: 0.28em;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-indent: 0.28em;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3.7vw, 3rem);
+  margin-bottom: 1.2rem;
+  max-width: 780px;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  letter-spacing: 0.45rem;
+  font-size: 0.8rem;
+}
+
+.heroSubtitle {
+  font-family: "Orbitron", "Exo 2", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.6rem;
+  font-size: clamp(0.74rem, 1.1vw, 1rem);
+  margin-top: 1.3rem;
+}
+
+.brands {
+  margin-top: 1.1rem;
+  letter-spacing: 0.34rem;
+  font-size: 0.92rem;
+}
+
+.heroBrands {
+  margin-top: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4rem;
+  font-family: "Orbitron", "Exo 2", sans-serif;
+  letter-spacing: 0.26rem;
+  text-transform: uppercase;
+  font-size: clamp(0.84rem, 1.1vw, 1rem);
+}
+
+.heroBrands .divider {
+  opacity: 0.68;
+  letter-spacing: 0;
+}
+
+.buttonRow {
+  margin-top: 1.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+button {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(28, 28, 28, 0.7);
+  color: #f4f4f4;
+  padding: 0.78rem 1.2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.13rem;
+  text-transform: uppercase;
+  font-family: "Exo 2", sans-serif;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: rgba(70, 70, 70, 0.4);
+}
+
+.split {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.leftPanel {
+  width: min(460px, 100%);
+}
+
+.statCard {
+  background: rgba(17, 17, 17, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 1.1rem;
+  margin-top: 0.85rem;
+}
+
+.statCard h3 {
+  font-size: 2rem;
+}
+
+.statCard p {
+  margin-top: 0.35rem;
+  color: rgba(255, 255, 255, 0.73);
+}
+
+.black {
+  background: #030303;
+}
+
+.metrics {
+  display: flex;
+  gap: 2.1rem;
+  margin-bottom: 4.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.chipGrid {
+  margin-top: 1.8rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.chipCard {
+  min-height: 230px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(30, 30, 30, 0.72));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chipCard h3 {
+  font-size: 2rem;
+}
+
+.chipCard p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.buildersGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(190px, 1fr));
+}
+
+.builderCard {
+  background: rgba(26, 43, 51, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1rem;
+}
+
+.builderCard h3 {
+  letter-spacing: 0.16rem;
+  margin-bottom: 0.8rem;
+}
+
+.builderCard p {
+  margin-bottom: 0.48rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.92rem;
+}
+
+.leftNarrow {
+  max-width: 480px;
+  margin-left: 4%;
+}
+
+ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+ul li {
+  margin-bottom: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.kardashev {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.65rem;
+}
+
+.kardashev span {
+  padding: 0.8rem 1rem;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.costGrid {
+  margin-top: 2.2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+}
+
+.costGrid h3 {
+  font-size: 1rem;
+  margin-bottom: 0.56rem;
+}
+
+.costGrid p {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.bg-hero {
+  background-image: url("/assets/hero.png");
+}
+
+.bg-capacity {
+  background-image: url("/assets/capacity.png");
+}
+
+.bg-lunar {
+  background-image: url("/assets/lunar.png");
+}
+
+.bg-builders {
+  background-image: url("/assets/builders.png");
+}
+
+.bg-sun {
+  background-image: url("/assets/sun.png");
+}
+
+.bg-civilization {
+  background-image: url("/assets/civilization.png");
+}
+
+.bg-space {
+  background-image: url("/assets/space.png");
+}
+
+@media (max-width: 920px) {
+  .postHeroTop {
+    min-height: 28vh;
+  }
+
+  .postHeroMiddle {
+    min-height: 34vh;
+    gap: 1.3rem;
+    padding: 2.5rem 1rem;
+  }
+
+  .section {
+    min-height: 82vh;
+  }
+
+  .chipGrid,
+  .buildersGrid,
+  .costGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics {
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .leftNarrow {
+    margin-left: 0;
   }
 }
